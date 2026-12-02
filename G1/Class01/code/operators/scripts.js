@@ -34,6 +34,12 @@ console.log(counter); // 3
 counter--;
 console.log(counter); // 2
 
+// increment by 2
+// counter = counter + 2;
+counter += 2;
+// counter = counter * 3;
+counter *= 3;
+
 
 console.log("================ COMPARISON OPERATORS ================");
 // Comparison operators ALWAYS result in a boolean value (true or false)
