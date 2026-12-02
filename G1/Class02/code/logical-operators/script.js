@@ -1,11 +1,14 @@
 console.log("=================== LOGICAL OPERATORS ===================");
+// Used with Boolean values or expressions ***
+// Purpose: to control the flow of code execution
 
+// OPERAND(30) OPERATOR(>) OPERAND(50) *
 console.log(30 > 50); // false
 console.log(30 < 50); // true
 
-
 console.log("");
 console.log("========= Logical 'AND' && =========");
+// && returns true if both operands are true, otherwise false
 
 console.log(true && true); // true
 console.log(true && false); // false
@@ -25,6 +28,7 @@ console.log(expression);
 
 console.log("");
 console.log("========= Logical 'OR' || =========");
+// || returns true if at least one of the operands is true, otherwise false
 
 console.log(true || true); // true
 console.log(true || false); // true
@@ -40,6 +44,7 @@ console.log(number1 > number2 || number2 >= 10);
 // false || true ===> true
 
 console.log(5 > 0 && (5 + 6 > 10) || 10 < 5); // true
+// Breakdown:
 // 5 > 0 => true
 // 5 + 6 > 10 => true
 // true && true ===> true
@@ -49,6 +54,7 @@ console.log(5 > 0 && (5 + 6 > 10) || 10 < 5); // true
 
 console.log("");
 console.log("========= Logical 'NOT' ! =========");
+// ! is an operator that negates the value of its operand
 
 console.log(!true); // false
 console.log(!false); // true
@@ -60,6 +66,7 @@ console.log(!isValid); // true
 let numOne = 100;
 let numTwo = 1000;
 console.log(!(numOne > numTwo) && numTwo >= 999); // true
+// Breakdown:
 // 1) !(numOne > numTwo) ===> !(100 > 1000) ===> !(false) ===> true
 // 2) numTwo >= 999 ===> 1000 >= 999 ===> true
 // Result: true && true ===> true
@@ -67,6 +74,9 @@ console.log(!(numOne > numTwo) && numTwo >= 999); // true
 
 console.log("");
 console.log("=================== EQUALITIES ===================");
+// = assignment operator 
+// == equality => evaluates only value*
+// === strict equality => evaluates value* and type* => USED IN MOST CASES
 
 // console.log(3 = 3); // ERROR 
 console.log(3 == "3"); // true
@@ -95,9 +105,14 @@ console.log("=================== TRUTHY/FALSY VALUES ===================");
     - ...
 */
 
+// ways to check if a single value is truthy or falsy
 console.log(Boolean("")); // false
 console.log(Boolean(" ")); // true
 console.log(Boolean(123)); // true
 console.log(Boolean(0)); // false
 console.log(Boolean("0")); // true
+// or the newer fancier way :))
 console.log(!!("0")); // true
+
+
+// Understanding truthy and falsy values is crucial when writing conditional statements *
