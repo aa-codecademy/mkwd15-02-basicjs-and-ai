@@ -108,7 +108,7 @@ function Hotel(hotelName, rooms, booked) {
     this.name = hotelName;
 
     //this.rooms is the property of the object we are creating -> rooms is the param that we send when we send values for our object
-    this.rooms = rooms;
+    this.rooms = rooms + 5;
     this.bookedRooms = booked;
     this.checkAvailability = function(){
         //debugger
@@ -159,3 +159,4 @@ function windowSize(){
 }
 
 windowSize();
+//window.windowSize();
